@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Melon Flap: Cloud Hop Social Preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="55%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <radialGradient id="melonFlesh" cx="42%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#ff6b81"/>
+      <stop offset="70%" stop-color="#ff3b5c"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g fill="#ffffff" opacity="0.88">
+    <circle cx="130" cy="490" r="64"/><circle cx="210" cy="465" r="80"/><circle cx="300" cy="495" r="66"/>
+    <circle cx="880" cy="140" r="54"/><circle cx="950" cy="120" r="68"/><circle cx="1030" cy="145" r="56"/>
+    <circle cx="860" cy="540" r="76"/><circle cx="970" cy="520" r="92"/><circle cx="1090" cy="545" r="72"/>
+  </g>
+  <g transform="translate(260, 290) rotate(-10) scale(2.2)">
+    <path d="M-24 2 C-48 -24, -64 -14, -60 4 C-56 18, -38 22, -22 12 Z" fill="#4ade80" stroke="#14532d" stroke-width="3.5"/>
+    <ellipse cx="0" cy="4" rx="44" ry="40" fill="#16a34a" stroke="#14532d" stroke-width="4.5"/>
+    <ellipse cx="0" cy="-2" rx="37" ry="33" fill="#ecfccb"/>
+    <ellipse cx="0" cy="-4" rx="32" ry="28" fill="url(#melonFlesh)"/>
+    <circle cx="-6" cy="-6" r="5.5" fill="#0f172a"/><circle cx="-4" cy="-8" r="2" fill="#ffffff"/>
+    <circle cx="16" cy="-6" r="5.5" fill="#0f172a"/><circle cx="18" cy="-8" r="2" fill="#ffffff"/>
+    <path d="M-6 5 Q5 19 16 5 Z" fill="#4c0519" stroke="#1e1b4b" stroke-width="2.5"/>
+    <ellipse cx="5" cy="11" rx="5.5" ry="3" fill="#fb7185"/>
+  </g>
+  <text x="500" y="250" font-family="'Fira Code', monospace" font-size="80" font-weight="700" fill="#ffffff">Melon Flap</text>
+  <text x="504" y="325" font-family="'Fira Code', monospace" font-size="34" font-weight="700" fill="#fef08a">288 Levels • Top 100 Ranked</text>
+  <text x="504" y="395" font-family="'Fira Code', monospace" font-size="24" font-weight="600" fill="#f8fafc">Flap the smiley watermelon into the clouds!</text>
+</svg>

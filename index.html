@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" class="mf-standalone">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#2563eb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <title>Melon Flap: Cloud Hop — 288-Level Smiley Watermelon Arcade Game</title>
+  <meta name="description" content="Flap an animated smiley watermelon through fluffy sky clouds across 288 escalating levels and climb the Top 100 leaderboard on mobile, tablet, or desktop.">
+
+  <!-- Open Graph / Viral Social Share Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Melon Flap: Cloud Hop (288 Levels | Top 100)">
+  <meta property="og:description" content="Flap the animated smiley watermelon into the clouds across 288 escalating levels and claim Rank #001.">
+  <meta property="og:image" content="assets/og-preview.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Melon Flap: Cloud Hop (288 Levels | Top 100)">
+  <meta name="twitter:description" content="Flap the animated smiley watermelon across 288 levels and climb the Top 100 ranking.">
+  <meta name="twitter:image" content="assets/og-preview.svg">
+
+  <!-- Add noindex, follow immediately when opened via a shareable challenge hyperlink -->
+  <script>
+    (function () {
+      try {
+        var h = window.location.hash || '';
+        var s = window.location.search || '';
+        if (/^#?beat\/[a-z0-9-]+-\d+-l\d+$/i.test(h) || /[?&]beat=/i.test(s)) {
+          var meta = document.createElement('meta');
+          meta.name = 'robots';
+          meta.content = 'noindex, follow';
+          meta.setAttribute('data-mf-robots', 'true');
+          document.head.appendChild(meta);
+        }
+      } catch (_e) {}
+    })();
+  </script>
+
+  <!-- Fira Code Monospace Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body class="mf-standalone">
+  <main
+    id="melon-flap-root"
+    class="mf-standalone-root"
+    data-melon-flap-auto
+    data-embedded="false"
+    data-level="1"
+    data-fullscreen="true"
+    data-sound="on"
+    data-music="on"
+  ></main>
+
+  <noscript>
+    <div style="padding:24px;text-align:center;color:#fff;font-family:'Fira Code',monospace;">
+      <h1>Melon Flap: Cloud Hop</h1>
+      <p>Please enable JavaScript to play Melon Flap: Cloud Hop.</p>
+    </div>
+  </noscript>
+
+  <!-- Zero-build modular engine scripts (works on GitHub Pages, WordPress, HTTP, and local file://) -->
+  <script src="js/config.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/leaderboard.js" defer></script>
+  <script src="js/audio.js" defer></script>
+  <script src="js/particles.js" defer></script>
+  <script src="js/watermelon.js" defer></script>
+  <script src="js/obstacles.js" defer></script>
+  <script src="js/renderer.js" defer></script>
+  <script src="js/engine.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

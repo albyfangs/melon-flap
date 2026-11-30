@@ -1,0 +1,18 @@
+{
+  "name": "Melon Flap: Cloud Hop",
+  "short_name": "Melon Flap",
+  "description": "Flap an animated smiley watermelon into the clouds across 288 escalating levels and climb the Top 100 leaderboard!",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#2563eb",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
